@@ -17,9 +17,9 @@ def page(file, name, body, script, cur):
 <link rel="icon" href="art/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,800;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css?v=3"></head>
 <body>
-<nav><div class="in"><a class="home" href="index.html" aria-label="Home"><img src="art/icon.png" alt=""><span>Survival Skill</span></a>{nav}</div></nav>
+<nav><div class="in"><a class="home" href="index.html" aria-label="Home"><img src="art/icon.png" alt=""><span>{TITLE}</span></a>{nav}</div></nav>
 {body}
 <footer><img src="art/logo.webp" alt="" loading="lazy" width="1000" height="563"><p>Written and illustrated by Courtnee R. Morris</p><p>Published by Mack N' Morris Entertainment</p><p>© 2026 Courtnee R. Morris. All rights reserved.</p></footer>
 <script src="data.js"></script>
