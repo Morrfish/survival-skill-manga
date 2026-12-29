@@ -88,6 +88,12 @@ dt{font-weight:700;color:#ffdf9f}dd{margin:0;line-height:1.35}
 @media(max-width:600px){.cast{grid-template-columns:1fr}.cast img{aspect-ratio:1;object-position:top}}
 
 /* gallery */
+[hidden]{display:none!important}
+.albums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 24px;margin-top:36px}
+.albums a{text-decoration:none}
+.albums img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;border-radius:8px;transition:transform .25s}
+.albums a:hover img{transform:translateY(-6px)}
+.albums h2{font-size:28px;margin:16px 0 4px}.albums p{margin:0}
 .wall{columns:4 240px;column-gap:14px;margin-top:32px}
 .wall button{display:block;width:100%;padding:0;border:0;background:none;margin:0 0 14px;cursor:zoom-in;break-inside:avoid;border-radius:6px;overflow:hidden}
 .wall img{width:100%;transition:transform .3s}.wall button:hover img{transform:scale(1.04)}

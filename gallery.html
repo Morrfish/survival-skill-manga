@@ -12,20 +12,34 @@
 <body>
 <nav><div class="in"><a class="home" href="index.html" aria-label="Home"><img src="art/icon.png" alt=""><span>Survival Skill</span></a><a href="read.html">Read</a><a href="characters.html">Characters</a><a href="gallery.html" aria-current=page>Gallery</a></div></nav>
 
-<section class="band dark" style="min-height:80vh"><div class="in"><h1 style="font-size:clamp(38px,6vw,64px)">Gallery</h1>
-<p class="lead" style="margin:14px 0 0">Chapter title art and covers from the first saga. Tap a picture to see it large.</p><div class="wall" id="wall"></div></div></section>
+<section class="band dark" style="min-height:80vh"><div class="in"><h1 id="name" style="font-size:clamp(38px,6vw,64px)">Gallery</h1>
+<p class="lead" id="line" style="margin:14px 0 0">Pick an album.</p><div class="jump" id="tabs" hidden></div><div class="albums" id="albums"></div><div class="wall" id="wall" hidden></div></div></section>
 <dialog id="box" aria-label="Picture"><img id="big" alt=""><div class="bar"><button id="prev" aria-label="Previous picture">‹</button><span id="cap"></span><button id="next" aria-label="Next picture">›</button><button id="shut" aria-label="Close">×</button></div></dialog>
+<script src="albums.js"></script>
 
 <footer><img src="art/logo.webp" alt="" loading="lazy" width="1000" height="563"><p>Written and illustrated by Courtnee R. Morris</p><p>Published by Mack N' Morris Entertainment</p><p>© 2026 Courtnee R. Morris. All rights reserved.</p></footer>
 <script src="data.js"></script>
 <script>{
 
   const $ = i => document.getElementById(i);
-  const all = VOLUMES.flatMap(V => [[`pages/v${V.v}/000.webp`, `Volume ${V.v} cover`, `pages/v${V.v}/000.webp`], ...V.ch.map(c => { const n = String(c[0]).padStart(2, '0'); return [`art/ch${n}-s.webp`, `Chapter ${c[0]}: ${c[1]}`, `art/ch${n}.webp`]; })]);
-  all.unshift(['art/hero-1000.webp', 'The road into the forest', 'art/hero.webp']);
-  $('wall').innerHTML = all.map((a, i) => `<button data-i="${i}" aria-label="${a[1]}"><img src="${a[0]}" alt="" loading="lazy"${i ? ' width="400" height="600"' : ' width="1000" height="563"'} style="height:auto"></button>`).join('');
-  let at = 0;
-  const show = i => { at = (i + all.length) % all.length; $('big').src = all[at][2]; $('big').alt = $('cap').textContent = all[at][1]; };
+  const story = VOLUMES.flatMap(V => [[`pages/v${V.v}/000.webp`, `Volume ${V.v} cover`, `pages/v${V.v}/000.webp`, 400, 600], ...V.ch.map(c => { const n = String(c[0]).padStart(2, '0'); return [`art/ch${n}-s.webp`, `Chapter ${c[0]}: ${c[1]}`, `art/ch${n}.webp`, 400, 600]; })]);
+  story.unshift(['art/hero-1000.webp', 'The road into the forest', 'art/hero.webp', 1000, 563]);
+  const sets = [{ id: 'story', name: 'Covers and chapter art', line: 'Every cover and chapter title picture from the first saga.', cover: 'art/hero.webp', pics: story }, ...ALBUMS];
+  $('albums').innerHTML = sets.map(s => `<a href="#${s.id}"><img src="${s.cover}" alt=""><h2>${s.name}</h2><p>${s.pics.length} pictures</p></a>`).join('');
+  let all = story, at = 0;
+  const show = i => { at = (i + all.length) % all.length; $('big').src = all[at][2]; $('big').alt = $('cap').textContent = all[at][1]; new Image().src = all[(at + 1) % all.length][2]; };
+  const open = () => {
+    const s = sets.find(x => '#' + x.id === location.hash); if ($('box').open) $('box').close();
+    $('name').textContent = s ? s.name : 'Gallery'; $('line').textContent = s ? s.line : 'Pick an album.';
+    $('albums').hidden = !!s; $('wall').hidden = $('tabs').hidden = !s; document.title = (s ? s.name : 'Gallery') + ' | Survival Skill manga';
+    if (s) {
+      all = s.pics;
+      $('tabs').innerHTML = '<a href="#">All albums</a>' + sets.filter(x => x !== s).map(x => `<a href="#${x.id}">${x.name}</a>`).join('');
+      $('wall').innerHTML = all.map((a, i) => `<button data-i="${i}" aria-label="${a[1]}"><img src="${a[0]}" alt="" loading="lazy" width="${a[3]}" height="${a[4]}"></button>`).join('');
+    }
+    scrollTo({ top: 0, behavior: 'instant' });
+  };
+  addEventListener('hashchange', open); open();
   $('wall').onclick = e => { const b = e.target.closest('button'); if (b) { show(+b.dataset.i); $('box').showModal(); } };
   $('prev').onclick = () => show(at - 1); $('next').onclick = () => show(at + 1); $('shut').onclick = () => $('box').close();
   $('box').onclick = e => { if (e.target === $('box')) $('box').close(); };
