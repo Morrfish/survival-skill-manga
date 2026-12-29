@@ -17,7 +17,7 @@ def page(file, name, body, script, cur):
 <link rel="icon" href="art/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,800;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3"></head>
+<link rel="stylesheet" href="style.css?v=4"></head>
 <body>
 <nav><div class="in"><a class="home" href="index.html" aria-label="Home"><img src="art/icon.png" alt=""><span>{TITLE}</span></a>{nav}</div></nav>
 {body}
@@ -85,7 +85,7 @@ page('gallery.html', 'Gallery | Survival Skill manga', '''
 <section class="band dark" style="min-height:80vh"><div class="in"><h1 id="name" style="font-size:clamp(38px,6vw,64px)">Gallery</h1>
 <p class="lead" id="line" style="margin:14px 0 0">Pick an album.</p><div class="jump" id="tabs" hidden></div><div class="albums" id="albums"></div><div class="wall" id="wall" hidden></div></div></section>
 <dialog id="box" aria-label="Picture"><img id="big" alt=""><div class="bar"><button id="prev" aria-label="Previous picture">‹</button><span id="cap"></span><button id="next" aria-label="Next picture">›</button><button id="shut" aria-label="Close">×</button></div></dialog>
-<script src="albums.js"></script>
+<script src="albums.js?v=2"></script>
 ''', '''
   const $ = i => document.getElementById(i);
   const story = VOLUMES.flatMap(V => [[`pages/v${V.v}/000.webp`, `Volume ${V.v} cover`, `pages/v${V.v}/000.webp`, 400, 600], ...V.ch.map(c => { const n = String(c[0]).padStart(2, '0'); return [`art/ch${n}-s.webp`, `Chapter ${c[0]}: ${c[1]}`, `art/ch${n}.webp`, 400, 600]; })]);

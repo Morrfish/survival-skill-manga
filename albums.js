@@ -155,5 +155,62 @@ const ALBUMS = [
     450
    ]
   ]
+ },
+ {
+  "id": "sports",
+  "name": "Sports",
+  "line": "Seven very strong women. Very breakable equipment.",
+  "cover": "art/sports/01-basketball-rim-v1.webp",
+  "pics": [
+   [
+    "art/sports/01-basketball-rim-v1-s.webp",
+    "Basketball: One Dunk Too Many",
+    "art/sports/01-basketball-rim-v1.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/02-tennis-strings-v1-s.webp",
+    "Tennis: String Theory",
+    "art/sports/02-tennis-strings-v1.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/03-pickleball-paddle-v3-s.webp",
+    "Pickleball: A Little Too Much Power",
+    "art/sports/03-pickleball-paddle-v3.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/04-gymnastics-ribbon-v2-s.webp",
+    "Gymnastics: Ribbon Rescue",
+    "art/sports/04-gymnastics-ribbon-v2.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/05-powerlifting-bar-v2-s.webp",
+    "Powerlifting: Barbell Problems",
+    "art/sports/05-powerlifting-bar-v2.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/06-skiing-snowmelt-v1-s.webp",
+    "Skiing: Too Warm for Winter",
+    "art/sports/06-skiing-snowmelt-v1.webp",
+    600,
+    450
+   ],
+   [
+    "art/sports/07-football-dummy-v1-s.webp",
+    "Football: Dummy Down",
+    "art/sports/07-football-dummy-v1.webp",
+    600,
+    450
+   ]
+  ]
  }
 ];

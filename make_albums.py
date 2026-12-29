@@ -1,4 +1,4 @@
-﻿# Builds the picture albums. To add one: add a block to ALBUMS, then run  python make_albums.py
+# Builds the picture albums. To add one: add a block to ALBUMS, then run  python make_albums.py
 # Each picture is (file name in the source folder, caption). The first picture is the album cover unless 'cover' names another.
 import os, json
 from PIL import Image
@@ -29,6 +29,15 @@ ALBUMS = [
         ('09-selfie-miso-veyra-v1.png', 'Misora and Veyra at Sunset'),
         ('07-selfie-tessara-aeris-v1.png', 'Tessara and Aeris by the Pool'),
         ('04-selfie-all-beach-v1.png', 'Beach Day: Everyone in Frame')]),
+    dict(id='sports', name='Sports', line='Seven very strong women. Very breakable equipment.',
+         src='girls-sports-comedy-art-v1/art/original', cover='01-basketball-rim-v1.png', pics=[
+        ('01-basketball-rim-v1.png', 'Basketball: One Dunk Too Many'),
+        ('02-tennis-strings-v1.png', 'Tennis: String Theory'),
+        ('03-pickleball-paddle-v3.png', 'Pickleball: A Little Too Much Power'),
+        ('04-gymnastics-ribbon-v2.png', 'Gymnastics: Ribbon Rescue'),
+        ('05-powerlifting-bar-v2.png', 'Powerlifting: Barbell Problems'),
+        ('06-skiing-snowmelt-v1.png', 'Skiing: Too Warm for Winter'),
+        ('07-football-dummy-v1.png', 'Football: Dummy Down')]),
 ]
 out = []
 for a in ALBUMS:
