@@ -22,7 +22,7 @@ def page(file, name, body, script, cur):
 <nav><div class="in"><a class="home" href="index.html" aria-label="Home"><img src="art/icon.png" alt=""><span>{TITLE}</span></a>{nav}</div></nav>
 {body}
 <footer><img src="art/logo.webp" alt="" loading="lazy" width="1000" height="563"><p>Written and illustrated by Courtnee R. Morris</p><p>Published by Mack N' Morris Entertainment</p><p>© 2026 Courtnee R. Morris. All rights reserved.</p></footer>
-<script src="data.js"></script>
+<script src="data.js?v=2"></script>
 <script>{{
 {script}
 }}</script>

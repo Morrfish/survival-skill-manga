@@ -1,14 +1,14 @@
 // Volumes, chapters and cast. Page numbers count from 0 (0 is the cover).
 const VOLUMES = [
-  { v: 1, n: 234, line: 'A new world. An extraordinary appetite.',
+  { v: 1, n: 236, line: 'A new world. An extraordinary appetite.',
     blurb: "Ren just wanted a meal that wouldn't make him sick. A second chance in another world comes with a survival skill, a poisoned dragon scale, and an impossible egg beside his bed.",
-    ch: [[1, 'I Just Wanted a Stronger Stomach', 6], [2, "There's a Dragon Woman in My Room", 48], [3, 'Stay If You Want', 74], [4, 'An Easy Job', 100], [5, 'The Forest Has a King', 126], [6, 'The Venom Has a Name', 152], [7, 'A Quiet Kind of Brave', 178], [8, 'Names on the Ledger', 204]] },
-  { v: 2, n: 218, line: 'A place to come back to.',
+    ch: [[1, 'I Just Wanted a Stronger Stomach', 6], [2, "There's a Dragon Woman in My Room", 48], [3, 'Stay If You Want', 74], [4, 'An Easy Job', 100], [5, 'The Forest Has a King', 126], [6, 'The Venom Has a Name', 154], [7, 'A Quiet Kind of Brave', 180], [8, 'Names on the Ledger', 206]] },
+  { v: 2, n: 222, line: 'A place to come back to.',
     blurb: "Trapped miners, a storm in the mountains and a village with failing water. Ren's growing party finds that making a home takes more than surviving a fight.",
-    ch: [[9, 'Something Solid to Stand On', 6], [10, 'Hands Under the Mountain', 32], [11, 'Feathers in the Storm', 58], [12, "The Girl Who Wouldn't Stay Grounded", 84], [13, 'A Home Nobody Can Take', 110], [14, 'Save Me a Seat', 136], [15, 'Roots of Our Own', 162], [16, 'What Belongs to No King', 188]] },
-  { v: 3, n: 266, line: 'Nobody has to stand alone.',
+    ch: [[9, 'Something Solid to Stand On', 6], [10, 'Hands Under the Mountain', 32], [11, 'Feathers in the Storm', 60], [12, "The Girl Who Wouldn't Stay Grounded", 88], [13, 'A Home Nobody Can Take', 114], [14, 'Save Me a Seat', 140], [15, 'Roots of Our Own', 166], [16, 'What Belongs to No King', 192]] },
+  { v: 3, n: 278, line: 'Nobody has to stand alone.',
     blurb: 'Beyond the bridge, Vaelkor is gathering the forest. As the danger closes in, Ren and his companions must discover what it really means to fight together.',
-    ch: [[17, 'Where the Light Stops', 6], [18, 'A Door Left Open', 32], [19, "The General Who Wouldn't Yield", 58], [20, 'No One Behind Us', 84], [21, 'Ask Us This Time', 118], [22, 'The Friend Who Stayed', 144], [23, 'The Family We Choose', 178], [24, 'A Table With Room', 220]] }
+    ch: [[17, 'Where the Light Stops', 6], [18, 'A Door Left Open', 32], [19, "The General Who Wouldn't Yield", 58], [20, 'No One Behind Us', 84], [21, 'Ask Us This Time', 120], [22, 'The Friend Who Stayed', 146], [23, 'The Family We Choose', 184], [24, 'A Table With Room', 230]] }
 ];
 
 const ALLIES = [
@@ -19,7 +19,7 @@ const ALLIES = [
     facts: [['Element', 'Fire and dragon scale'], ['Weapon', 'Longsword'], ['Wants', 'To be wanted for more than her strength'], ['Limit', 'Panic and exhaustion make her fire unstable']] },
   { id: 'nyssara', name: 'Nyssara', role: 'The venom', bg: '#5b1f45', deep: '#3a122c', ch: 6,
     egg: "The Beast King's venom",
-    quote: 'What if it is useful for something besides hurting people?',
+    quote: "What if it's useful for something besides hurting people?",
     bio: "Quiet, observant and dryly funny once she trusts you. Nyssara hatched afraid that touching anyone could hurt them, and chose to learn remedies instead. King Vaelkor insists the venom in her makes her his. She has her own answer to that.",
     facts: [['Element', 'Venom and antidotes'], ['Weapon', 'Paired daggers'], ['Wants', 'Closeness she does not have to earn'], ['Limit', 'Powerful antidotes drain her badly']] },
   { id: 'tessara', name: 'Tessara', role: 'The mountain', bg: '#a86a0c', deep: '#4a2f0d', ch: 10,

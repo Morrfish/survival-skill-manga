@@ -72,7 +72,7 @@ footer{display:flex;gap:12px;align-items:center;padding:8px max(14px,env(safe-ar
 <div id="roll" hidden></div>
 <footer><input type="range" id="bar" min="0" value="0" aria-label="Page"><span id="lab" aria-live="polite"></span></footer>
 <div id="toc" hidden role="dialog" aria-label="Chapters and pages"></div>
-<script src="data.js"></script>
+<script src="data.js?v=2"></script>
 <script>{
   const $ = i => document.getElementById(i), Q = new URLSearchParams(location.search);
   const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, x) { try { localStorage.setItem(k, JSON.stringify(x)); } catch (e) {} } };
@@ -81,7 +81,7 @@ footer{display:flex;gap:12px;align-items:center;padding:8px max(14px,env(safe-ar
   const saved = store.get('ssm-v' + V.v);
   let at = Q.has('p') ? clamp(+Q.get('p')) : clamp(saved || 0), busy = false, io = null, rolling = false, turnId = 0;
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const src = (i, t) => `pages/v${V.v}/${t ? 't/' : ''}${String(i).padStart(3, '0')}.webp`;
+  const src = (i, t) => `pages/v${V.v}/${t ? 't/' : ''}${String(i).padStart(3, '0')}.webp?e=2`;
   const chOf = i => [...V.ch].reverse().find(c => c[2] <= i);
   const wide = () => innerWidth > innerHeight && innerWidth > 700;
   let pick = store.get('ssm-mode'), mode = '';
