@@ -212,5 +212,63 @@ const ALBUMS = [
     450
    ]
   ]
+ },
+ {
+  "id": "parties",
+  "name": "Beach, pool and slumber party",
+  "line": "Sun, snacks and one very late movie night.",
+  "cover": "art/parties/03-slumber-party-v1.webp",
+  "pics": [
+   [
+    "art/parties/01-present-day-beach-v1-s.webp",
+    "Girls' Beach Day",
+    "art/parties/01-present-day-beach-v1.webp",
+    600,
+    450
+   ],
+   [
+    "art/parties/02-swim-party-v1-s.webp",
+    "Pool Party: Summer Splash",
+    "art/parties/02-swim-party-v1.webp",
+    600,
+    450
+   ],
+   [
+    "art/parties/03-slumber-party-v1-s.webp",
+    "Girls' Night: Slumber Party",
+    "art/parties/03-slumber-party-v1.webp",
+    600,
+    450
+   ]
+  ]
+ },
+ {
+  "id": "bathhouse",
+  "name": "Bathhouse getaway",
+  "line": "Hot springs, good company and tea afterward.",
+  "cover": "art/bathhouse/03-yukata-lounge-v1.webp",
+  "pics": [
+   [
+    "art/bathhouse/01-lantern-garden-onsen-v3-s.webp",
+    "Lantern Garden Onsen",
+    "art/bathhouse/01-lantern-garden-onsen-v3.webp",
+    600,
+    450
+   ],
+   [
+    "art/bathhouse/02-hinoki-bathhouse-v2-s.webp",
+    "Hinoki Bathhouse Afternoon",
+    "art/bathhouse/02-hinoki-bathhouse-v2.webp",
+    600,
+    450
+   ],
+   [
+    "art/bathhouse/03-yukata-lounge-v1-s.webp",
+    "Yukata and Tea After the Bath",
+    "art/bathhouse/03-yukata-lounge-v1.webp",
+    600,
+    450
+   ]
+  ]
  }
 ];

@@ -38,6 +38,16 @@ ALBUMS = [
         ('05-powerlifting-bar-v2.png', 'Powerlifting: Barbell Problems'),
         ('06-skiing-snowmelt-v1.png', 'Skiing: Too Warm for Winter'),
         ('07-football-dummy-v1.png', 'Football: Dummy Down')]),
+    dict(id='parties', name='Beach, pool and slumber party', line='Sun, snacks and one very late movie night.',
+         src='modern-girls-party-art-v1/art/original', cover='03-slumber-party-v1.png', pics=[
+        ('01-present-day-beach-v1.png', "Girls' Beach Day"),
+        ('02-swim-party-v1.png', 'Pool Party: Summer Splash'),
+        ('03-slumber-party-v1.png', "Girls' Night: Slumber Party")]),
+    dict(id='bathhouse', name='Bathhouse getaway', line='Hot springs, good company and tea afterward.',
+         src='japanese-bathhouse-art-v1/art/original', cover='03-yukata-lounge-v1.png', pics=[
+        ('01-lantern-garden-onsen-v3.png', 'Lantern Garden Onsen'),
+        ('02-hinoki-bathhouse-v2.png', 'Hinoki Bathhouse Afternoon'),
+        ('03-yukata-lounge-v1.png', 'Yukata and Tea After the Bath')]),
 ]
 out = []
 for a in ALBUMS:
