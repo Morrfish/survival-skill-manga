@@ -85,7 +85,7 @@ page('gallery.html', 'Gallery | Survival Skill manga', '''
 <section class="band dark" style="min-height:80vh"><div class="in"><h1 id="name" style="font-size:clamp(38px,6vw,64px)">Gallery</h1>
 <p class="lead" id="line" style="margin:14px 0 0">Pick an album.</p><div class="jump" id="tabs" hidden></div><div class="albums" id="albums"></div><div class="wall" id="wall" hidden></div></div></section>
 <dialog id="box" aria-label="Picture"><img id="big" alt=""><div class="bar"><button id="prev" aria-label="Previous picture">‹</button><span id="cap"></span><button id="next" aria-label="Next picture">›</button><button id="shut" aria-label="Close">×</button></div></dialog>
-<script src="albums.js?v=3"></script>
+<script src="albums.js?v=4"></script>
 ''', '''
   const $ = i => document.getElementById(i);
   const story = VOLUMES.flatMap(V => [[`pages/v${V.v}/000.webp`, `Volume ${V.v} cover`, `pages/v${V.v}/000.webp`, 400, 600], ...V.ch.map(c => { const n = String(c[0]).padStart(2, '0'); return [`art/ch${n}-s.webp`, `Chapter ${c[0]}: ${c[1]}`, `art/ch${n}.webp`, 400, 600]; })]);
